@@ -1,1 +1,3 @@
-# Entrez
+Entrez is a biological database which gives you access to gene and protein sequence data. It is provided by the National Center for Biotechnology Information. You can access their Entrez database online at [NIH's portal](https://www.ncbi.nlm.nih.gov/search/).
+
+They also have an API which allows you to access all these sequences and incorporate them into your software projects. The Entrez database has been encorporated into the Django API using Biopythons Entrez methods
